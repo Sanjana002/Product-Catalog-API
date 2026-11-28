@@ -1,0 +1,1 @@
+REST API for an e-commerce product catalog (Spring Boot, JPA, H2)
